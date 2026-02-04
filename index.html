@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo List App</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <form id="todoForm">
+      <input type="text" id="taskInput" placeholder="Masukkan tugas..." required />
+      <input type="date" id="dateInput" required />
+      <button type="submit">Tambah</button>
+    </form>
+
+    <div class="filter">
+      <select id="filterStatus">
+        <option value="all">Semua</option>
+        <option value="done">Selesai</option>
+        <option value="pending">Belum</option>
+      </select>
+      <button id="deleteAll">Hapus Semua</button>
+    </div>
+
+    <!-- List -->
+    <table>
+      <thead>
+        <tr>
+          <th>Tugas</th>
+          <th>Tanggal</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="todoList"></tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
